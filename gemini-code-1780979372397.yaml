@@ -1,0 +1,6 @@
+task: 摘要內容
+constraints:
+  - 嚴禁廢話
+  - 僅輸出重點
+  - 中文回答
+output_format: bullet_points

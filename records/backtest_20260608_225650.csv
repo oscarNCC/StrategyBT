@@ -1,0 +1,15 @@
+# StrategyBT Configuration
+# Initial Equity: $10000.00
+# Fixed Dollar Amount: $200.00
+# Stop Loss Offset: $0.07
+# Trail Step: $0.10
+# Start Time: 07:30
+# End Time: 10:00
+#
+Symbol,Date,EntryTime,ExitTime,EntryPrice,ExitPrice,Shares,GrossPnL,Commission,NetPnL,MacroState,MicroConditions,ExitReason
+VELO,2026-02-10,2026-02-10T14:17:01+00:00,2026-02-10T14:17:13+00:00,16.3600,16.3900,12,0.36,0.70,-0.34,PULLBACK,MACD=True;EMA_Slope=True;Price_vs_VWAP=True;Volume=True;L2=True,stop_loss
+#
+# Summary
+# TotalTrades: 1
+# TotalNetPnL: $-0.34
+# FinalEquity: $9999.66

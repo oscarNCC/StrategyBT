@@ -1,0 +1,17 @@
+# StrategyBT Configuration
+# Initial Equity: $10000.00
+# Fixed Dollar Amount: $200.00
+# Stop Loss Offset: $0.07
+# Trail Step: $0.10
+# Start Time: 06:00
+# End Time: 10:00
+#
+Symbol,Date,EntryTime,ExitTime,EntryPrice,ExitPrice,Shares,GrossPnL,Commission,NetPnL,MacroState,MicroConditions,ExitReason
+SNSE,2026-02-18,2026-02-18T13:54:00+00:00,2026-02-18T13:54:00+00:00,28.1600,28.2200,7,0.42,0.70,-0.28,PULLBACK,MACD=True,stop_loss
+SNSE,2026-02-18,2026-02-18T14:05:00+00:00,2026-02-18T14:05:00+00:00,29.0000,28.7900,6,-1.26,0.70,-1.96,PULLBACK,MACD=True,stop_loss
+SNSE,2026-02-18,2026-02-18T14:45:02+00:00,2026-02-18T14:45:03+00:00,28.4500,28.4900,7,0.28,0.70,-0.42,PULLBACK,MACD=True,stop_loss
+#
+# Summary
+# TotalTrades: 3
+# TotalNetPnL: $-2.66
+# FinalEquity: $9997.34

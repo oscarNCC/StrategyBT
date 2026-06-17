@@ -1,0 +1,15 @@
+# StrategyBT Configuration
+# Initial Equity: $10000.00
+# Fixed Dollar Amount: $200.00
+# Stop Loss Offset: $0.07
+# Trail Step: $0.10
+# Start Time: 07:30
+# End Time: 10:00
+#
+Symbol,Date,EntryTime,ExitTime,EntryPrice,ExitPrice,Shares,GrossPnL,Commission,NetPnL,MacroState,MicroConditions,ExitReason
+GLTO,2025-09-23,2025-09-23T11:42:00+00:00,2025-09-23T11:43:04+00:00,6.4700,6.6900,30,6.60,0.70,5.90,PULLBACK,MACD=True;EMA_Slope=True;Price_vs_VWAP=True;Volume=True;L2=True,stop_loss
+#
+# Summary
+# TotalTrades: 1
+# TotalNetPnL: $5.90
+# FinalEquity: $10005.90

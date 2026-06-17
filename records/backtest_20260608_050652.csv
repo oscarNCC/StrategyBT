@@ -1,0 +1,26 @@
+# StrategyBT Configuration
+# Initial Equity: $10000.00
+# Fixed Dollar Amount: $200.00
+# Stop Loss Offset: $0.07
+# Trail Step: $0.10
+# Start Time: 07:30
+# End Time: 10:00
+#
+Symbol,Date,EntryTime,ExitTime,EntryPrice,ExitPrice,Shares,GrossPnL,Commission,NetPnL,MacroState,MicroConditions,ExitReason
+ELAB,2026-02-03,2026-02-03T12:35:00+00:00,2026-02-03T12:36:25+00:00,4.0300,4.1600,49,6.37,0.70,5.67,PULLBACK,MACD=True;EMA_Slope=True;Price_vs_VWAP=True;Volume=True;L2=True,stop_loss
+ELAB,2026-02-03,2026-02-03T12:36:25+00:00,2026-02-03T12:36:39+00:00,4.1600,4.0800,48,-3.84,0.70,-4.54,PULLBACK,MACD=True;EMA_Slope=True;Price_vs_VWAP=True;Volume=True;L2=True,stop_loss
+ELAB,2026-02-03,2026-02-03T12:36:39+00:00,2026-02-03T12:36:55+00:00,4.1000,4.0100,48,-4.32,0.70,-5.02,PULLBACK,MACD=True;EMA_Slope=True;Price_vs_VWAP=True;Volume=True;L2=True,stop_loss
+ELAB,2026-02-03,2026-02-03T12:36:55+00:00,2026-02-03T12:37:09+00:00,4.0100,3.9400,49,-3.43,0.70,-4.13,PULLBACK,MACD=True;EMA_Slope=True;Price_vs_VWAP=True;Volume=True;L2=True,stop_loss
+ELAB,2026-02-03,2026-02-03T12:37:10+00:00,2026-02-03T12:38:18+00:00,3.9600,4.1800,50,11.00,0.70,10.30,PULLBACK,MACD=True;EMA_Slope=True;Price_vs_VWAP=True;Volume=True;L2=True,stop_loss
+ELAB,2026-02-03,2026-02-03T12:39:00+00:00,2026-02-03T12:39:06+00:00,4.2700,4.3700,46,4.60,0.70,3.90,PULLBACK,MACD=True;EMA_Slope=True;Price_vs_VWAP=True;Volume=True;L2=True,stop_loss
+ELAB,2026-02-03,2026-02-03T12:39:06+00:00,2026-02-03T12:39:14+00:00,4.3700,4.3000,45,-3.15,0.70,-3.85,PULLBACK,MACD=True;EMA_Slope=True;Price_vs_VWAP=True;Volume=True;L2=True,stop_loss
+ELAB,2026-02-03,2026-02-03T12:39:14+00:00,2026-02-03T12:39:18+00:00,4.3000,4.2000,46,-4.60,0.70,-5.30,PULLBACK,MACD=True;EMA_Slope=True;Price_vs_VWAP=True;Volume=True;L2=True,stop_loss
+ELAB,2026-02-03,2026-02-03T12:39:18+00:00,2026-02-03T12:40:00+00:00,4.2000,4.1200,47,-3.76,0.70,-4.46,PULLBACK,MACD=True;EMA_Slope=True;Price_vs_VWAP=True;Volume=True;L2=True,stop_loss
+ELAB,2026-02-03,2026-02-03T12:40:00+00:00,2026-02-03T12:40:29+00:00,4.1300,4.0600,48,-3.36,0.70,-4.06,PULLBACK,MACD=True;EMA_Slope=True;Price_vs_VWAP=True;Volume=True;L2=True,stop_loss
+ELAB,2026-02-03,2026-02-03T12:40:29+00:00,2026-02-03T12:40:31+00:00,4.0600,3.9700,49,-4.41,0.70,-5.11,PULLBACK,MACD=True;EMA_Slope=True;Price_vs_VWAP=True;Volume=True;L2=True,stop_loss
+ELAB,2026-02-03,2026-02-03T12:40:31+00:00,2026-02-03T12:41:07+00:00,4.0000,3.9300,50,-3.50,0.70,-4.20,PULLBACK,MACD=True;EMA_Slope=True;Price_vs_VWAP=True;Volume=True;L2=True,stop_loss
+#
+# Summary
+# TotalTrades: 12
+# TotalNetPnL: $-20.80
+# FinalEquity: $9979.20

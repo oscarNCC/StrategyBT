@@ -1,0 +1,13 @@
+# StrategyBT Configuration
+# Initial Equity: $10000.00
+# Fixed Dollar Amount: $200.00
+# Stop Loss Offset: $0.20
+# Trail Step: $0.10
+# Start Time: 07:30
+# End Time: 10:00
+#
+#
+# Summary
+# TotalTrades: 0
+# TotalNetPnL: $0.00
+# FinalEquity: $10000.00

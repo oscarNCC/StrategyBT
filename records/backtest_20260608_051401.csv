@@ -1,0 +1,15 @@
+# StrategyBT Configuration
+# Initial Equity: $10000.00
+# Fixed Dollar Amount: $200.00
+# Stop Loss Offset: $0.07
+# Trail Step: $0.10
+# Start Time: 07:30
+# End Time: 10:00
+#
+Symbol,Date,EntryTime,ExitTime,EntryPrice,ExitPrice,Shares,GrossPnL,Commission,NetPnL,MacroState,MicroConditions,ExitReason
+BCDA,2025-09-18,2025-09-18T11:39:52+00:00,2025-09-18T11:56:39+00:00,1.4500,1.3800,137,-9.59,0.96,-10.55,BREAKOUT,MACD=True;EMA_Slope=True;Price_vs_VWAP=True;Volume=True;L2=True,stop_loss
+#
+# Summary
+# TotalTrades: 1
+# TotalNetPnL: $-10.55
+# FinalEquity: $9989.45

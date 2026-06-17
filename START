@@ -1,0 +1,5 @@
+PS D:\work_space\StrategyBT> & D:\work_space\StrategyBT\.venv\Scripts\Activate.ps1
+(.venv) PS D:\work_space\StrategyBT> cd .\frontend\
+(.venv) PS D:\work_space\StrategyBT\frontend> npm run dev
+
+

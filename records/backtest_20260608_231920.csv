@@ -1,0 +1,19 @@
+# StrategyBT Configuration
+# Initial Equity: $10000.00
+# Fixed Dollar Amount: $200.00
+# Stop Loss Offset: $0.07
+# Trail Step: $0.10
+# Start Time: 07:30
+# End Time: 10:00
+#
+Symbol,Date,EntryTime,ExitTime,EntryPrice,ExitPrice,Shares,GrossPnL,Commission,NetPnL,MacroState,MicroConditions,ExitReason
+BNAI,2026-02-05,2026-02-05T12:43:06+00:00,2026-02-05T12:43:07+00:00,30.1600,30.0600,6,-0.60,0.70,-1.30,PULLBACK,,stop_loss
+BNAI,2026-02-05,2026-02-05T12:53:00+00:00,2026-02-05T12:53:33+00:00,30.0000,29.8800,6,-0.72,0.70,-1.42,PULLBACK,,stop_loss
+BNAI,2026-02-05,2026-02-05T13:45:28+00:00,2026-02-05T13:45:55+00:00,29.0000,29.3000,6,1.80,0.70,1.10,PULLBACK,,stop_loss
+BNAI,2026-02-05,2026-02-05T14:36:06+00:00,2026-02-05T14:36:10+00:00,27.3100,27.2200,7,-0.63,0.70,-1.33,PULLBACK,,stop_loss
+BNAI,2026-02-05,2026-02-05T14:49:00+00:00,2026-02-05T14:49:00+00:00,27.4600,27.3800,7,-0.56,0.70,-1.26,PULLBACK,,stop_loss
+#
+# Summary
+# TotalTrades: 5
+# TotalNetPnL: $-4.21
+# FinalEquity: $9995.79

@@ -1,0 +1,8 @@
+pandas
+numpy
+pytz
+fastapi
+uvicorn[standard]
+pydantic
+databento
+python-dotenv
